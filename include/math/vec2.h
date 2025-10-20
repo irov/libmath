@@ -99,6 +99,7 @@ namespace mt
     float sqrlength_v2_v2( const mt::vec2f & _a, const mt::vec2f & _b );
 
     float length_f( const mt::vec2f & _a, const mt::vec2f & _b );
+    float sqrlength_f( const mt::vec2f & _a );
 
     bool cmp_v2_v2( const mt::vec2f & _a, const mt::vec2f & _b );
 

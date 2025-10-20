@@ -170,6 +170,11 @@ namespace mt
         return _in1 + (_in2 - _in1) * _scale;
     }
     //////////////////////////////////////////////////////////////////////////
+    MT_CONSTEXPR float sqrlength_f( float _a )
+    {
+        return _a * _a;
+    }
+    //////////////////////////////////////////////////////////////////////////
     MT_CONSTEXPR float cross2_f( float _a, float _b, float _c, float _d )
     {
         return _a * _d - _c * _b;

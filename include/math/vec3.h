@@ -93,6 +93,8 @@ namespace mt
     void ident_v3( mt::vec3f * const _out );
 
     float length_f( const mt::vec3f & _a, const mt::vec3f & _b );
+    float sqrlength_f( const mt::vec3f & _a );
+
     float length_v3_v3( const mt::vec3f & _a, const mt::vec3f & _b );
     float length_v3( const mt::vec3f & _a );
     float sqrlength_v3_v3( const mt::vec3f & _a, const mt::vec3f & _b );

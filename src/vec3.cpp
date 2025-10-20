@@ -179,9 +179,15 @@ namespace mt
         return mt::length_v3_v3( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
+    float sqrlength_f( const mt::vec3f & _a )
+    {
+        return sqrlength_v3( _a );
+    }
+    //////////////////////////////////////////////////////////////////////////
     float length_v3_v3( const mt::vec3f & _a, const mt::vec3f & _b )
     {
         mt::vec3f c = _a - _b;
+
         float len = c.length();
 
         return len;
@@ -190,6 +196,7 @@ namespace mt
     float sqrlength_v3_v3( const mt::vec3f & _a, const mt::vec3f & _b )
     {
         mt::vec3f c = _a - _b;
+
         float sqrlength = c.sqrlength();
 
         return sqrlength;

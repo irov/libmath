@@ -150,6 +150,11 @@ namespace mt
         return l;
     }
     //////////////////////////////////////////////////////////////////////////
+    float sqrlength_f( const mt::vec2f & _a )
+    {
+        return mt::sqrlength_v2( _a );
+    }
+    //////////////////////////////////////////////////////////////////////////
     float length_v2( const mt::vec2f & _a )
     {
         float l = _a.length();
