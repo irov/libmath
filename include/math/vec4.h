@@ -99,7 +99,7 @@ namespace mt
 
     void norm_v4_v4( mt::vec4f * const _out, const mt::vec4f & _rhs );
     float norm_v4_v4_f( mt::vec4f * const _out, const mt::vec4f & _rhs );
-    mt::vec4f norm_v4_v4( const mt::vec4f & _rhs );
+    mt::vec4f norm_v4( const mt::vec4f & _rhs );
     void norm_safe_v4( mt::vec4f * const _out, const mt::vec4f & _rhs, float _err = 1e-06 );
     mt::vec4f norm_safe_v4( const mt::vec4f & _rhs );
 

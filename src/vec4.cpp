@@ -346,7 +346,7 @@ namespace mt
         return l;
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec4f norm_v4_v4( const mt::vec4f & _rhs )
+    mt::vec4f norm_v4( const mt::vec4f & _rhs )
     {
         mt::vec4f out;
         mt::norm_v4_v4( &out, _rhs );
