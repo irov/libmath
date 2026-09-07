@@ -36,7 +36,7 @@ namespace mt
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const mt::vec3f & mat3f::operator []( size_t i )const
+    const mt::vec3f & mat3f::operator []( size_t i ) const
     {
         return (&v0)[i];
     }

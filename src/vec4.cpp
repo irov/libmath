@@ -66,7 +66,7 @@ namespace mt
         return (&x)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const float vec4f::operator [] ( size_t i )const
+    float vec4f::operator [] ( size_t i ) const
     {
         return (&x)[i];
     }

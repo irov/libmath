@@ -18,7 +18,7 @@ namespace mt
         mat3f( float _v00, float _v01, float _v02, float _v10, float _v11, float _v12, float _v20, float _v21, float _v22 );
 
         mt::vec3f & operator[]( size_t i );
-        const mt::vec3f & operator[]( size_t i )const;
+        const mt::vec3f & operator[]( size_t i ) const;
 
         mt::mat3f & operator=( const mt::mat3f & _rhs );
 

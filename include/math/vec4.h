@@ -23,7 +23,7 @@ namespace mt
         mt::vec4f & operator=( const mt::vec4f & _rhs );
 
         float & operator []( size_t i );
-        const float operator []( size_t i ) const;
+        float operator []( size_t i ) const;
 
         template <int K>
         float & get_t()

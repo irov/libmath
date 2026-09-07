@@ -38,7 +38,7 @@ namespace mt
         return (&x)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const float quatf::operator [] ( size_t i )const
+    float quatf::operator [] ( size_t i ) const
     {
         return (&x)[i];
     }

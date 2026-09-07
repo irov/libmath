@@ -17,7 +17,7 @@ namespace mt
         mat2f( const mt::vec2f & _v0, const mt::vec2f & _v1 );
 
         mt::vec2f & operator[]( size_t i );
-        const mt::vec2f & operator[]( size_t i )const;
+        const mt::vec2f & operator[]( size_t i ) const;
 
         mt::mat2f & operator=( const mt::mat2f & _m2 );
     };

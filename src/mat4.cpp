@@ -31,7 +31,7 @@ namespace mt
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const mt::vec4f & mat4f::operator [] ( size_t i )const
+    const mt::vec4f & mat4f::operator [] ( size_t i ) const
     {
         return (&v0)[i];
     }

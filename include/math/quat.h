@@ -24,7 +24,7 @@ namespace mt
         void multiply( const mt::quatf & left, const mt::vec3f & right );
 
         float & operator [] ( size_t i );
-        const float operator [] ( size_t i )const;
+        float operator [] ( size_t i ) const;
 
         quatf & operator=( const mt::quatf & q );
 

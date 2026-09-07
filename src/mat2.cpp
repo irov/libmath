@@ -24,7 +24,7 @@ namespace mt
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const mt::vec2f & mat2f::operator []( size_t i )const
+    const mt::vec2f & mat2f::operator []( size_t i ) const
     {
         return (&v0)[i];
     }

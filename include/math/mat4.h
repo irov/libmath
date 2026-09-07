@@ -21,7 +21,7 @@ namespace mt
         mat4f( const mt::mat4f & _rhs );
 
         mt::vec4f & operator [] ( size_t i );
-        const mt::vec4f & operator [] ( size_t i )const;
+        const mt::vec4f & operator [] ( size_t i ) const;
 
         mt::mat4f & operator = ( const mt::mat4f & _rhs );
 
