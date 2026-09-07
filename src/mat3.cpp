@@ -31,17 +31,17 @@ namespace mt
     {
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec3f & mat3f::operator []( size_t i )
+    mt::vec3f & mat3f::operator [] ( size_t i )
     {
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const mt::vec3f & mat3f::operator []( size_t i ) const
+    const mt::vec3f & mat3f::operator [] ( size_t i ) const
     {
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::mat3f & mat3f::operator=( const mt::mat3f & _rhs )
+    mt::mat3f & mat3f::operator = ( const mt::mat3f & _rhs )
     {
         v0 = _rhs.v0;
         v1 = _rhs.v1;
@@ -65,14 +65,14 @@ namespace mt
         return mt::cmp_v3_v3( _a.v0, _b.v0 ) && mt::cmp_v3_v3( _a.v1, _b.v1 ) && mt::cmp_v3_v3( _a.v2, _b.v2 );
     }
     //////////////////////////////////////////////////////////////////////////
-    bool operator==( const mt::mat3f & _a, const mt::mat3f & _b )
+    bool operator == ( const mt::mat3f & _a, const mt::mat3f & _b )
     {
         return mt::cmp_m3_m3( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
-    bool operator!=( const mt::mat3f & _a, const mt::mat3f & _b )
+    bool operator != ( const mt::mat3f & _a, const mt::mat3f & _b )
     {
-        return !operator==( _a, _b );
+        return !operator == ( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
     void mul_m3_v3( mt::vec3f * const _out, const mt::mat3f & _m, const mt::vec3f & _v )
@@ -88,7 +88,7 @@ namespace mt
         _out->y = mt::dot_v3_v2( _m.v1, _v );
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec3f operator*( const mt::mat3f & _m, const mt::vec3f & _v )
+    mt::vec3f operator * ( const mt::mat3f & _m, const mt::vec3f & _v )
     {
         mt::vec3f out;
         mt::mul_m3_v3( &out, _m, _v );
@@ -103,7 +103,7 @@ namespace mt
         _out->z = _m.v0.z * _v.x + _m.v1.z * _v.y + _m.v2.z * _v.z;
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec3f operator* ( const mt::vec3f & _v, const mt::mat3f & _m )
+    mt::vec3f operator * ( const mt::vec3f & _v, const mt::mat3f & _m )
     {
         mt::vec3f out;
         mt::mul_v3_m3( &out, _v, _m );

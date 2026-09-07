@@ -26,7 +26,7 @@ namespace mt
         float & operator [] ( size_t i );
         float operator [] ( size_t i ) const;
 
-        quatf & operator=( const mt::quatf & q );
+        quatf & operator = ( const mt::quatf & q );
 
         float length() const;
         void normalize();

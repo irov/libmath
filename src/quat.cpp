@@ -148,7 +148,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     bool operator != ( const mt::quatf & _a, const mt::quatf & _b )
     {
-        return !operator==( _a, _b );
+        return !operator == ( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
     void add_q_q( mt::quatf * const _out, const mt::quatf & _a, const mt::quatf & _b )
@@ -214,7 +214,7 @@ namespace mt
         mt::add_v3_v3( _out, _v3, uv );
     };
     //////////////////////////////////////////////////////////////////////////
-    vec3f operator*( const mt::quatf & _q, const mt::vec3f & _v3 )
+    vec3f operator * ( const mt::quatf & _q, const mt::vec3f & _v3 )
     {
         mt::vec3f out;
         mt::mul_q_v3( &out, _q, _v3 );
@@ -240,7 +240,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     quatf operator / ( const mt::quatf & _q, float _v )
     {
-        return operator*( _q, 1 / _v );;
+        return operator * ( _q, 1 / _v );;
     }
     //////////////////////////////////////////////////////////////////////////
     float dot_q_q( const mt::quatf & _a, const mt::quatf & _b )

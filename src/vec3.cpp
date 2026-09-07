@@ -332,7 +332,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     vec3f operator / ( const mt::vec3f & _rhs, const float _val )
     {
-        return operator*( _rhs, 1 / _val );
+        return operator * ( _rhs, 1 / _val );
     }
     //////////////////////////////////////////////////////////////////////////
     void neg_v3( mt::vec3f * const _out )

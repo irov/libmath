@@ -78,17 +78,17 @@ namespace mt
         return _a.x == 0.f && _a.y == 0.f && _a.z == 0.f;
     }
 
-    bool operator==( const mt::vec3f & _a, const mt::vec3f & _b );
-    bool operator!=( const mt::vec3f & _a, const mt::vec3f & _b );
+    bool operator == ( const mt::vec3f & _a, const mt::vec3f & _b );
+    bool operator != ( const mt::vec3f & _a, const mt::vec3f & _b );
 
-    vec3f operator+( const mt::vec3f & _a, const mt::vec3f & _b );
-    vec3f operator-( const mt::vec3f & _a, const mt::vec3f & _b );
-    vec3f operator*( const mt::vec3f & _a, const mt::vec3f & _b );
-    vec3f operator*( const mt::vec3f & _rhs, const float _val );
-    vec3f operator*( const float _val, const mt::vec3f & _rhs );
-    vec3f operator/( const mt::vec3f & _a, const mt::vec3f & _b );
-    vec3f operator/( const mt::vec3f & _rhs, const float _val );
-    vec3f operator-( vec3f _rhs );
+    vec3f operator + ( const mt::vec3f & _a, const mt::vec3f & _b );
+    vec3f operator - ( const mt::vec3f & _a, const mt::vec3f & _b );
+    vec3f operator * ( const mt::vec3f & _a, const mt::vec3f & _b );
+    vec3f operator * ( const mt::vec3f & _rhs, const float _val );
+    vec3f operator * ( const float _val, const mt::vec3f & _rhs );
+    vec3f operator / ( const mt::vec3f & _a, const mt::vec3f & _b );
+    vec3f operator / ( const mt::vec3f & _rhs, const float _val );
+    vec3f operator - ( vec3f _rhs );
 
     void ident_v3( mt::vec3f * const _out );
 

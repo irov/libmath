@@ -20,7 +20,7 @@ namespace mt
         explicit uv4f( const mt::vec4f & _mask );
 
         mt::vec2f & operator [] ( size_t i );
-        const mt::vec2f & operator []( size_t i ) const;
+        const mt::vec2f & operator [] ( size_t i ) const;
 
         mt::uv4f & operator = ( const mt::uv4f & _rhs );
 
@@ -50,8 +50,8 @@ namespace mt
         static const mt::uv4f & identity();
     };
 
-    bool operator==( const mt::uv4f & _a, const mt::uv4f & _b );
-    bool operator!=( const mt::uv4f & _a, const mt::uv4f & _b );
+    bool operator == ( const mt::uv4f & _a, const mt::uv4f & _b );
+    bool operator != ( const mt::uv4f & _a, const mt::uv4f & _b );
 
     bool uv4_is_identity( const mt::uv4f & _uv );
     void uv4_identity( mt::uv4f * const _out );

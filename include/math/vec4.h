@@ -20,10 +20,10 @@ namespace mt
         vec4f( const mt::vec2f & _v0, const mt::vec2f & _v1 );        
         explicit vec4f( const float * _v );
 
-        mt::vec4f & operator=( const mt::vec4f & _rhs );
+        mt::vec4f & operator = ( const mt::vec4f & _rhs );
 
-        float & operator []( size_t i );
-        float operator []( size_t i ) const;
+        float & operator [] ( size_t i );
+        float operator [] ( size_t i ) const;
 
         template <int K>
         float & get_t()
@@ -63,18 +63,18 @@ namespace mt
         const float * buff() const;
     };
 
-    bool operator==( const mt::vec4f & _a, const mt::vec4f & _b );
-    bool operator!=( const mt::vec4f & _a, const mt::vec4f & _b );
+    bool operator == ( const mt::vec4f & _a, const mt::vec4f & _b );
+    bool operator != ( const mt::vec4f & _a, const mt::vec4f & _b );
 
-    mt::vec4f operator+( const mt::vec4f & _a, const mt::vec4f & _b );
-    mt::vec4f operator-( const mt::vec4f & _a, const mt::vec4f & _b );
-    mt::vec4f operator*( const mt::vec4f & _rhs, const mt::vec4f & _val );
-    mt::vec4f operator/( const mt::vec4f & _rhs, const mt::vec4f & _val );
-    mt::vec4f operator*( const mt::vec4f & _rhs, const mt::vec2f & _val );
-    mt::vec4f operator/( const mt::vec4f & _rhs, const mt::vec2f & _val );
-    mt::vec4f operator*( const mt::vec4f & _rhs, const float _val );
-    mt::vec4f operator/( const mt::vec4f & _rhs, const float _val );
-    mt::vec4f operator-( vec4f _rhs );
+    mt::vec4f operator + ( const mt::vec4f & _a, const mt::vec4f & _b );
+    mt::vec4f operator - ( const mt::vec4f & _a, const mt::vec4f & _b );
+    mt::vec4f operator * ( const mt::vec4f & _rhs, const mt::vec4f & _val );
+    mt::vec4f operator / ( const mt::vec4f & _rhs, const mt::vec4f & _val );
+    mt::vec4f operator * ( const mt::vec4f & _rhs, const mt::vec2f & _val );
+    mt::vec4f operator / ( const mt::vec4f & _rhs, const mt::vec2f & _val );
+    mt::vec4f operator * ( const mt::vec4f & _rhs, const float _val );
+    mt::vec4f operator / ( const mt::vec4f & _rhs, const float _val );
+    mt::vec4f operator - ( vec4f _rhs );
 
     void ident_v4( mt::vec4f * const _rhs );
     float length_v4( const mt::vec4f & _rhs );

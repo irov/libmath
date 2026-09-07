@@ -78,18 +78,18 @@ namespace mt
         return _v1.x == _v2.x && _v1.y == _v2.y;
     }
 
-    bool operator==( const mt::vec2f & _a, const mt::vec2f & _b );
-    bool operator!=( const mt::vec2f & _a, const mt::vec2f & _b );
-    mt::vec2f operator+( const mt::vec2f & _a, const mt::vec2f & _b );
-    mt::vec2f operator-( const mt::vec2f & _a, const mt::vec2f & _b );
-    mt::vec2f operator*( const mt::vec2f & _a, const mt::vec2f & _b );
-    mt::vec2f operator*( const mt::vec2f & _rhs, float _val );
-    mt::vec2f operator*( float _val, const mt::vec2f & _rhs );
-    mt::vec2f operator/( const mt::vec2f & _a, const mt::vec2f & _b );
-    mt::vec2f operator/( const mt::vec2f & _rhs, float _val );
-    mt::vec2f operator/( float _val, const mt::vec2f & _rhs );
-    mt::vec2f operator-( vec2f _rhs );
-    mt::vec2f operator+( vec2f _rhs );
+    bool operator == ( const mt::vec2f & _a, const mt::vec2f & _b );
+    bool operator != ( const mt::vec2f & _a, const mt::vec2f & _b );
+    mt::vec2f operator + ( const mt::vec2f & _a, const mt::vec2f & _b );
+    mt::vec2f operator - ( const mt::vec2f & _a, const mt::vec2f & _b );
+    mt::vec2f operator * ( const mt::vec2f & _a, const mt::vec2f & _b );
+    mt::vec2f operator * ( const mt::vec2f & _rhs, float _val );
+    mt::vec2f operator * ( float _val, const mt::vec2f & _rhs );
+    mt::vec2f operator / ( const mt::vec2f & _a, const mt::vec2f & _b );
+    mt::vec2f operator / ( const mt::vec2f & _rhs, float _val );
+    mt::vec2f operator / ( float _val, const mt::vec2f & _rhs );
+    mt::vec2f operator - ( vec2f _rhs );
+    mt::vec2f operator + ( vec2f _rhs );
 
     void ident_v2( mt::vec2f * const _a );
 

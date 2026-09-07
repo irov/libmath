@@ -212,7 +212,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     bool operator != ( const mt::vec4f & _a, const mt::vec4f & _b )
     {
-        return !operator==( _a, _b );
+        return !operator == ( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
     void add_v4_v3( mt::vec4f * const _out, const mt::vec4f & _a, const mt::vec3f & _b )

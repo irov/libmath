@@ -19,17 +19,17 @@ namespace mt
     {
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec2f & mat2f::operator []( size_t i )
+    mt::vec2f & mat2f::operator [] ( size_t i )
     {
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    const mt::vec2f & mat2f::operator []( size_t i ) const
+    const mt::vec2f & mat2f::operator [] ( size_t i ) const
     {
         return (&v0)[i];
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::mat2f & mat2f::operator=( const mt::mat2f & _m2 )
+    mt::mat2f & mat2f::operator = ( const mt::mat2f & _m2 )
     {
         v0 = _m2.v0;
         v1 = _m2.v1;
@@ -42,14 +42,14 @@ namespace mt
         return mt::cmp_v2_v2( _a.v0, _b.v0 ) && mt::cmp_v2_v2( _a.v1, _b.v1 );
     }
     //////////////////////////////////////////////////////////////////////////
-    bool operator==( const mt::mat2f & _a, const mt::mat2f & _b )
+    bool operator == ( const mt::mat2f & _a, const mt::mat2f & _b )
     {
         return mt::cmp_m2_m2( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
-    bool operator!=( const mt::mat2f & _a, const mt::mat2f & _b )
+    bool operator != ( const mt::mat2f & _a, const mt::mat2f & _b )
     {
-        return !operator==( _a, _b );
+        return !operator == ( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
     void mul_m2_v2( mt::vec2f * const _out, const mt::mat2f & _m, const mt::vec2f & _v )
@@ -58,7 +58,7 @@ namespace mt
         _out->y = mt::dot_v2_v2( _m.v1, _v );
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec2f operator*( const mt::mat2f & _m, const mt::vec2f & _v )
+    mt::vec2f operator * ( const mt::mat2f & _m, const mt::vec2f & _v )
     {
         mt::vec2f out;
         mt::mul_m2_v2( &out, _m, _v );
@@ -72,7 +72,7 @@ namespace mt
         _out->y = _m.v0.y * _v.x + _m.v1.y * _v.y;
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::vec2f operator* ( const mt::vec2f & _v, const mt::mat2f & _m )
+    mt::vec2f operator * ( const mt::vec2f & _v, const mt::mat2f & _m )
     {
         mt::vec2f out;
         mt::mul_v2_m2( &out, _v, _m );
@@ -88,7 +88,7 @@ namespace mt
         _out->v1.y = _a.v1.x * _b.v0.y + _a.v1.y * _b.v1.y;
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::mat2f operator* ( const mt::mat2f & _a, const mt::mat2f & _b )
+    mt::mat2f operator * ( const mt::mat2f & _a, const mt::mat2f & _b )
     {
         mt::mat2f out;
         mt::mul_m2_m2( &out, _a, _b );
@@ -102,7 +102,7 @@ namespace mt
         mt::add_v2_v2( &_out->v1, _a.v1, _b.v1 );
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::mat2f operator+( const mt::mat2f & _a, const mt::mat2f & _b )
+    mt::mat2f operator + ( const mt::mat2f & _a, const mt::mat2f & _b )
     {
         mt::mat2f out;
         mt::add_m2_m2( &out, _a, _b );
@@ -116,7 +116,7 @@ namespace mt
         mt::sub_v2_v2( &_out->v1, _a.v1, _b.v1 );
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::mat2f operator-( const mt::mat2f & _a, const mt::mat2f & _b )
+    mt::mat2f operator - ( const mt::mat2f & _a, const mt::mat2f & _b )
     {
         mt::mat2f out;
         mt::sub_m2_m2( &out, _a, _b );
@@ -130,7 +130,7 @@ namespace mt
         mt::mul_v2_f( &_out->v1, _rhs.v1, _val );
     }
     //////////////////////////////////////////////////////////////////////////
-    mt::mat2f operator*( const mt::mat2f & _rhs, float _val )
+    mt::mat2f operator * ( const mt::mat2f & _rhs, float _val )
     {
         mt::mat2f out;
         mt::scale_m2_s( &out, _rhs, _val );

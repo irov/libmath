@@ -92,7 +92,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     bool operator != ( const mt::uv4f & _a, const mt::uv4f & _b )
     {
-        return !operator==( _a, _b );
+        return !operator == ( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
     bool uv4_cmp( const mt::uv4f & _a, const mt::uv4f & _b )

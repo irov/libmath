@@ -199,7 +199,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     bool operator != ( const mt::vec2f & _a, const mt::vec2f & _b )
     {
-        return !operator==( _a, _b );
+        return !operator == ( _a, _b );
     }
     //////////////////////////////////////////////////////////////////////////
     void add_v2_v2( mt::vec2f * const _out, const mt::vec2f & _a, const mt::vec2f & _b )
@@ -290,7 +290,7 @@ namespace mt
     //////////////////////////////////////////////////////////////////////////
     mt::vec2f operator / ( const mt::vec2f & _rhs, float _val )
     {
-        return operator*( _rhs, 1 / _val );
+        return operator * ( _rhs, 1 / _val );
     }
     //////////////////////////////////////////////////////////////////////////
     mt::vec2f operator / ( float _val, const mt::vec2f & _rhs )

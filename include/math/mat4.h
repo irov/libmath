@@ -38,20 +38,20 @@ namespace mt
         static const mt::mat4f & identity();
     };
 
-    bool operator==( const mt::mat4f & _a, const mt::mat4f & _b );
-    bool operator!=( const mt::mat4f & _a, const mt::mat4f & _b );
+    bool operator == ( const mt::mat4f & _a, const mt::mat4f & _b );
+    bool operator != ( const mt::mat4f & _a, const mt::mat4f & _b );
 
-    mt::vec3f operator*( const mt::mat4f & m, const mt::vec3f & v );
-    mt::vec3f operator*( const mt::vec3f & v, const mt::mat4f & m );
+    mt::vec3f operator * ( const mt::mat4f & m, const mt::vec3f & v );
+    mt::vec3f operator * ( const mt::vec3f & v, const mt::mat4f & m );
 
-    mt::vec4f operator*( const mt::mat4f & m, const mt::vec4f & v );
-    mt::vec4f operator*( const mt::vec4f & v, const mt::mat4f & m );
+    mt::vec4f operator * ( const mt::mat4f & m, const mt::vec4f & v );
+    mt::vec4f operator * ( const mt::vec4f & v, const mt::mat4f & m );
 
-    mt::mat4f operator*( const mt::mat4f & _a, const mt::mat4f & _b );
-    mt::mat4f operator*( const mt::mat4f & _a, const mt::mat3f & _b );
+    mt::mat4f operator * ( const mt::mat4f & _a, const mt::mat4f & _b );
+    mt::mat4f operator * ( const mt::mat4f & _a, const mt::mat3f & _b );
 
-    mt::mat4f operator+( const mt::mat4f & _a, const mt::mat4f & _b );
-    mt::mat4f operator-( const mt::mat4f & _a, const mt::mat4f & _b );
+    mt::mat4f operator + ( const mt::mat4f & _a, const mt::mat4f & _b );
+    mt::mat4f operator - ( const mt::mat4f & _a, const mt::mat4f & _b );
 
     bool cmp_m4_m4( const mt::mat4f & _a, const mt::mat4f & _b );
 

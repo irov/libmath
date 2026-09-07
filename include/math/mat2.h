@@ -16,20 +16,20 @@ namespace mt
         mat2f( const mt::mat2f & _m2 );
         mat2f( const mt::vec2f & _v0, const mt::vec2f & _v1 );
 
-        mt::vec2f & operator[]( size_t i );
-        const mt::vec2f & operator[]( size_t i ) const;
+        mt::vec2f & operator [] ( size_t i );
+        const mt::vec2f & operator [] ( size_t i ) const;
 
-        mt::mat2f & operator=( const mt::mat2f & _m2 );
+        mt::mat2f & operator = ( const mt::mat2f & _m2 );
     };
 
-    bool operator==( const mt::mat2f & _a, const mt::mat2f & _b );
-    bool operator!=( const mt::mat2f & _a, const mt::mat2f & _b );
-    mt::vec2f operator*( const mt::mat2f & _m, const mt::vec2f & _v );
-    mt::vec2f operator*( const mt::vec2f & _v, const mt::mat2f & _m );
-    mt::mat2f operator*( const mt::mat2f & _a, const mt::mat2f & _b );
-    mt::mat2f operator+( const mt::mat2f & _a, const mt::mat2f & _b );
-    mt::mat2f operator-( const mt::mat2f & _a, const mt::mat2f & _b );
-    mt::mat2f operator*( const mt::mat2f & _rhs, float _val );
+    bool operator == ( const mt::mat2f & _a, const mt::mat2f & _b );
+    bool operator != ( const mt::mat2f & _a, const mt::mat2f & _b );
+    mt::vec2f operator * ( const mt::mat2f & _m, const mt::vec2f & _v );
+    mt::vec2f operator * ( const mt::vec2f & _v, const mt::mat2f & _m );
+    mt::mat2f operator * ( const mt::mat2f & _a, const mt::mat2f & _b );
+    mt::mat2f operator + ( const mt::mat2f & _a, const mt::mat2f & _b );
+    mt::mat2f operator - ( const mt::mat2f & _a, const mt::mat2f & _b );
+    mt::mat2f operator * ( const mt::mat2f & _rhs, float _val );
 
     bool cmp_m2_m2( const mt::mat2f & _a, const mt::mat2f & _b );
     void mul_m2_v2( mt::vec2f * const _out, const mt::mat2f & _m, const mt::vec2f & _v );
