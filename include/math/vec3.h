@@ -131,7 +131,7 @@ namespace mt
     void norm_v3_v3( mt::vec3f * const _out, const mt::vec3f & _rhs );
     float norm_v3_v3_f( mt::vec3f * const _out, const mt::vec3f & _rhs );
     vec3f norm_v3( const mt::vec3f & _rhs );
-    void norm_safe_v3( mt::vec3f * const _out, const mt::vec3f & _rhs, float _err = 1e-06 );
+    void norm_safe_v3( mt::vec3f * const _out, const mt::vec3f & _rhs, float _err = 1e-06f );
     vec3f norm_safe_v3( const mt::vec3f & _rhs );
 
     float get_axis_angle( const mt::vec3f & dir, int axis );
