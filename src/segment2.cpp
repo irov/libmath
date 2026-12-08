@@ -214,7 +214,7 @@ namespace mt
         mt::vec2f p1 = _segment0.b - _segment0.a;
         float t = mt::dot_v2_v2( p0, p1 ) / sqrl;
 
-        float tn = mt::clampf( 0.f, t, 1.f );
+        float tn = mt::clamp_f( 0.f, t, 1.f );
 
         *_out = _segment0.a + tn * (_segment0.b - _segment0.a);
     }

@@ -44,9 +44,15 @@ namespace mt
         return (_value < _min) ? _min : ((_value > _max) ? _max : _value);
     }
     //////////////////////////////////////////////////////////////////////////
+    MT_CONSTEXPR float clamp_f( float _leftBound, float _value, float _rightBound )
+    {
+        return mt::max_f( _leftBound, mt::min_f( _rightBound, _value ) );
+    }
+    //////////////////////////////////////////////////////////////////////////
+    // Compatibility with Mengine builds that call the old name.
     MT_CONSTEXPR float clampf( float _leftBound, float _value, float _rightBound )
     {
-        return max_f( _leftBound, min_f( _rightBound, _value ) );
+        return mt::clamp_f( _leftBound, _value, _rightBound );
     }
     //////////////////////////////////////////////////////////////////////////
     template< typename T >
@@ -168,6 +174,13 @@ namespace mt
     MT_CONSTEXPR float linerp_f1( float _in1, float _in2, float _scale )
     {
         return _in1 + (_in2 - _in1) * _scale;
+    }
+    //////////////////////////////////////////////////////////////////////////
+    MT_CONSTEXPR float smoothstep_f( float _value )
+    {
+        float t = mt::clamp_f( 0.f, _value, 1.f );
+
+        return t * t * (3.f - 2.f * t);
     }
     //////////////////////////////////////////////////////////////////////////
     MT_CONSTEXPR float sqrlength_f( float _a )
